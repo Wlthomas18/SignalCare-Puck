@@ -1,0 +1,54 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SignalCare Puck — Camera-Free Room & Dose Helper</title>
+  <style>
+    :root { --bg: #0f1419; --card: #182028; --text: #eef3f7; --muted: #a9b7c4; --accent: #56b6c2; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.55; }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 48px 20px 72px; }
+    .tag { display: inline-block; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); margin-bottom: 10px; }
+    h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.1; margin: 0 0 14px; }
+    .lead { font-size: 1.15rem; color: var(--muted); max-width: 62ch; margin: 0 0 28px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin: 24px 0 36px; }
+    .card { background: var(--card); border: 1px solid rgba(255,255,255,.08); border-radius: 12px; padding: 18px; }
+    .card h2 { font-size: 1rem; margin: 0 0 8px; }
+    .card p { margin: 0; color: var(--muted); font-size: .95rem; }
+    .box { background: var(--card); border-left: 3px solid var(--accent); padding: 16px 18px; border-radius: 8px; color: var(--muted); }
+    footer { margin-top: 40px; font-size: .9rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <span class="tag">Hardware &amp; Wellness Prototype</span>
+    <h1>SignalCare Puck</h1>
+    <p class="lead">Camera-free Wi-Fi CSI sensing paired with a 1.4-inch bedside screen for confirmed medication reminders, room presence awareness, and calm email/phone alerts.</p>
+
+
+    <section class="grid">
+      <div class="card">
+        <h2>1. Dose Confirmation</h2>
+        <p>Capture a prescription label via companion OCR, confirm dose and schedule manually, and trigger screen + audio cues.</p>
+      </div>
+      <div class="card">
+        <h2>2. CSI Presence</h2>
+        <p>Tracks room movement and stillness without cameras or wearables, escalating a reminder if no motion appears.</p>
+      </div>
+      <div class="card">
+        <h2>3. Calm Comms</h2>
+        <p>Routes only allowlisted texts, calls, or flagged emails over local-first bridges—no feed scrolling.</p>
+      </div>
+    </section>
+
+
+    <section class="box">
+      <strong>Scope &amp; Safety:</strong> Wellness and reminder aid only—not an FDA-cleared medical device or diagnostic. Local-first privacy defaults; grant funds target bench validation, RF/display noise testing, and small pilot check-ins.
+    </section>
+
+
+    <footer>Contact: add your email or GitHub Pages URL before publishing.</footer>
+  </main>
+</body>
+</html>
